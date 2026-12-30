@@ -34,6 +34,7 @@
 
 ### APIs and Wrappers
 - [BWAPI](https://github.com/bwapi/bwapi): The BroodWar API, used to create AI that can play Brood War through C++.
+- [BWRAPI](https://github.com/moccohello/bwrapi): An open-source StarCraft: Remastered API for frame-by-frame game observation, AI bot development, replay analysis, and BWAPI 4.4 compatibility on Windows.
 - [BWMirror](https://github.com/vjurenka/BWMirror): A Java wrapper for BWAPI.
 - [BW Web API](https://github.com/evanandrewrose/bw-web-api) A Typescript wrapper of Brood War Remastered API.
 - [JBWAPI](https://github.com/JavaBWAPI/JBWAPI): A more up-to-date Java wrapper for BWAPI.
